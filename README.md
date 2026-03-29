@@ -14,7 +14,7 @@ A RESTful API for managing a bookstore, built with Node.js and Express. Supports
 - Update an existing book
 - Delete a book
 
-###
+### Installation
 1. Clone the repo:
 git clone https://github.com/Shaquillew93/Bookstore-API.git
 
